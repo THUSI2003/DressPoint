@@ -1,148 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kumudu Dress Point | Home</title>
+    <title>Kumudu Dress Point | Clothing shop in Colombo 03</title>
+    <meta name="description"
+        content="Handloom, linen and silk clothing from Kumudu Dress Point, Colombo 03. Order on WhatsApp with islandwide delivery.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@700;800&family=Yaldevi:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+    <a href="#main" class="skip-link">Skip to content</a>
 
     <!-- Header & Navigation -->
     <header class="site-header">
         <div class="container header-inner">
-            <a href="index.html" class="logo">Kumudu <span>Dress Point</span></a>
+            <a href="index.html" class="logo">Kumudu Dress Point</a>
 
-            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+            <nav id="nav-links" class="nav-links" aria-label="Main">
+                <ul>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
 
-            <ul id="nav-links" class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="products.html">Products</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li>
-                    <button type="button" class="cart-btn" onclick="openCart()">
-                        Cart (<span id="cart-count">0</span>)
-                    </button>
-                </li>
-            </ul>
+            <div class="header-actions">
+                <button type="button" class="cart-btn" onclick="openCart()">
+                    Cart <span id="cart-count" class="cart-count">0</span>
+                </button>
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false"
+                    aria-controls="nav-links">Menu</button>
+            </div>
         </div>
     </header>
 
-    <main>
+    <main id="main">
         <!-- Hero Section -->
         <section class="hero">
-            <div class="container hero-grid">
+            <img src="images/hero-saree.jpg" alt="Woman wearing a purple silk saree with a wide gold woven border"
+                class="hero-image" width="1100" height="1650" fetchpriority="high">
+            <div class="container">
                 <div class="hero-text">
-                    <h1>Timeless Style for Everyday Living</h1>
-                    <p>
-                        Welcome to Kumudu Dress Point. Explore quality women's wear, men's shirts,
-                        traditional handlooms, and accessories at affordable Sri Lankan prices.
-                    </p>
+                    <h1>Handloom, linen and silk, made for Sri Lankan days</h1>
+                    <p>Clothes for the office, the weekend and the wedding. Order on WhatsApp or try them on at our
+                        Colombo&nbsp;03 shop.</p>
                     <div class="hero-buttons">
-                        <a href="products.html" class="btn btn-primary">Shop Now</a>
-                        <a href="contact.html" class="btn btn-outline">Visit Colombo Store</a>
+                        <a href="products.html" class="btn btn-gold">Shop all products</a>
+                        <a href="contact.html" class="btn btn-ghost">Visit the shop</a>
                     </div>
-                </div>
-                <div class="hero-image">
-                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=900&q=80" alt="Kumudu Dress Point Fashion Collection" onerror="imgFallback(this)">
                 </div>
             </div>
         </section>
+        <div class="woven-border"></div>
 
         <!-- Featured Products -->
         <section class="section">
             <div class="container">
-                <h2 class="section-title">Featured Collection</h2>
-                <p class="section-subtitle">Popular arrivals handpicked for this season.</p>
+                <div class="section-head">
+                    <h2>Featured this season</h2>
+                    <a href="products.html" class="text-link">View all products</a>
+                </div>
 
                 <!-- Populated by js/script.js -->
                 <div id="featured-grid" class="product-grid"></div>
-
-                <div style="text-align: center; margin-top: 32px;">
-                    <a href="products.html" class="btn btn-dark">View All Products</a>
-                </div>
             </div>
         </section>
 
-        <!-- Why Choose Us -->
+        <!-- How ordering works -->
         <section class="section section-alt">
-            <div class="container">
-                <h2 class="section-title">Why Shop With Us?</h2>
-                <p class="section-subtitle">Simple service and dependable quality across Sri Lanka.</p>
-
-                <div class="features-grid">
-                    <div class="feature-box">
-                        <h3>Quality Fabrics</h3>
-                        <p>Breathable cottons, linens, and traditional handloom weaves suited for Sri Lanka.</p>
-                    </div>
-                    <div class="feature-box">
-                        <h3>WhatsApp Ordering</h3>
-                        <p>Add items to your cart and send your full order directly to our WhatsApp number.</p>
-                    </div>
-                    <div class="feature-box">
-                        <h3>Islandwide Delivery</h3>
-                        <p>Fast and safe courier delivery from our Colombo 03 store right to your door.</p>
-                    </div>
-                </div>
+            <div class="container order-grid">
+                <h2>How to order</h2>
+                <ol class="steps">
+                    <li>
+                        <h3>Fill your cart</h3>
+                        <p>Pick your size and add everything you want. Your cart is saved on this device.</p>
+                    </li>
+                    <li>
+                        <h3>Send it on WhatsApp</h3>
+                        <p>We write the message for you, with every item, size and the total in rupees.</p>
+                    </li>
+                    <li>
+                        <h3>Get it delivered</h3>
+                        <p>We send your order by courier from Colombo&nbsp;03 to anywhere on the island.</p>
+                    </li>
+                </ol>
             </div>
         </section>
     </main>
 
     <!-- Footer -->
     <footer class="site-footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <h3>Kumudu Dress Point</h3>
-                    <p>Modern classic clothing store offering women's, men's, ethnic, and everyday essentials in Colombo.</p>
-                </div>
-                <div>
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Contact Details</h3>
-                    <p>No. 42, Galle Road, Colombo 03</p>
-                    <p>Phone: +94 77 123 4567</p>
-                    <p>Email: hello@kumududresspoint.lk</p>
-                </div>
+        <div class="container footer-grid">
+            <div>
+                <h2>Kumudu Dress Point</h2>
+                <p>Women's, men's and ethnic wear, and accessories, from our shop in Colombo&nbsp;03.</p>
             </div>
-            <div class="footer-bottom">
-                &copy; 2026 Kumudu Dress Point. All Rights Reserved.
+            <div>
+                <h2>Shop</h2>
+                <ul>
+                    <li><a href="products.html?category=Women">Women</a></li>
+                    <li><a href="products.html?category=Men">Men</a></li>
+                    <li><a href="products.html?category=Ethnic">Ethnic</a></li>
+                    <li><a href="products.html?category=Accessories">Accessories</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li>No. 42, Galle Road, Colombo&nbsp;03</li>
+                    <li><a href="tel:+94771234567">+94 77 123 4567</a></li>
+                    <li><a href="mailto:hello@kumududresspoint.lk">hello@kumududresspoint.lk</a></li>
+                </ul>
             </div>
         </div>
+        <p class="container footer-bottom">&copy; 2026 Kumudu Dress Point</p>
     </footer>
 
-    <!-- Shopping Cart Modal -->
-    <div id="cart-modal" class="cart-modal">
+    <!-- Shopping Cart Drawer (<dialog> gives us Esc to close and keyboard focus handling) -->
+    <dialog id="cart-modal" class="cart-drawer" aria-labelledby="cart-title">
         <div class="cart-box">
             <div class="cart-header">
-                <h2>Your Shopping Cart</h2>
+                <h2 id="cart-title">Your cart</h2>
                 <button type="button" class="close-btn" onclick="closeCart()" aria-label="Close cart">&times;</button>
             </div>
+            <div id="cart-undo" class="cart-undo" role="status"></div>
             <div id="cart-items" class="cart-items"></div>
-            <div class="cart-footer">
+            <div id="cart-footer" class="cart-footer">
                 <div class="cart-total">
-                    <span>Total:</span>
+                    <span>Total</span>
                     <span id="cart-total">Rs. 0</span>
                 </div>
-                <div class="cart-footer-buttons">
-                    <button type="button" class="btn btn-outline" onclick="clearCart()">Clear</button>
-                    <button type="button" class="btn btn-whatsapp" onclick="orderCartOnWhatsApp()">Order on WhatsApp</button>
-                </div>
+                <button type="button" class="btn btn-whatsapp btn-block" onclick="orderCartOnWhatsApp()">Order on
+                    WhatsApp</button>
+                <p class="cart-note">WhatsApp opens with your order written out. Nothing is sent until you press send.
+                </p>
+                <button type="button" class="text-btn" onclick="clearCart()">Clear cart</button>
             </div>
         </div>
-    </div>
+    </dialog>
 
     <!-- Notification Toast -->
-    <div id="toast" class="toast"></div>
+    <div id="toast" class="toast" role="status"></div>
 
     <script src="js/script.js"></script>
 </body>
+
 </html>
