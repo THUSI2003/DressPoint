@@ -4,113 +4,102 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | Kumudu Dress Point</title>
+    <meta name="description" content="Visit Kumudu Dress Point at No. 42, Galle Road, Colombo 03, or message us on WhatsApp.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@700;800&family=Yaldevi:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a href="#main" class="skip-link">Skip to content</a>
 
     <!-- Header & Navigation -->
     <header class="site-header">
         <div class="container header-inner">
-            <a href="index.html" class="logo">Kumudu <span>Dress Point</span></a>
+            <a href="index.html" class="logo">Kumudu Dress Point</a>
 
-            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+            <nav id="nav-links" class="nav-links" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
 
-            <ul id="nav-links" class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="products.html">Products</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
-                <li>
-                    <button type="button" class="cart-btn" onclick="openCart()">
-                        Cart (<span id="cart-count">0</span>)
-                    </button>
-                </li>
-            </ul>
+            <div class="header-actions">
+                <button type="button" class="cart-btn" onclick="openCart()">
+                    Cart <span id="cart-count" class="cart-count">0</span>
+                </button>
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
         </div>
     </header>
 
-    <main>
-        <!-- Page Banner -->
+    <main id="main">
         <section class="page-banner">
             <div class="container">
-                <h1>Contact Us</h1>
-                <p>Visit our Colombo store, call us, or send a message using the form below.</p>
+                <h1>Contact us</h1>
             </div>
         </section>
+        <div class="woven-border"></div>
 
         <!-- Contact Content -->
         <section class="section">
             <div class="container two-col">
                 <!-- Contact Form with JavaScript Validation -->
-                <div class="card-box">
-                    <h2>Send a Message</h2>
+                <div>
+                    <h2>Send a message</h2>
+                    <p class="form-intro">Your message opens in WhatsApp, ready for you to send.</p>
                     <form id="contact-form" novalidate>
                         <div class="form-group">
-                            <label for="name">Full Name *</label>
-                            <input type="text" id="name" placeholder="Enter your name">
+                            <label for="name">Full name</label>
+                            <input type="text" id="name" class="field" autocomplete="name" required aria-describedby="name-error">
                             <span id="name-error" class="form-error"></span>
                         </div>
 
                         <div class="form-group">
-                            <label for="email">Email Address *</label>
-                            <input type="email" id="email" placeholder="you@example.com">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" class="field" autocomplete="email" required aria-describedby="email-error">
                             <span id="email-error" class="form-error"></span>
                         </div>
 
                         <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" placeholder="+94 77 123 4567">
+                            <label for="phone">Phone number <span class="optional">(optional)</span></label>
+                            <input type="tel" id="phone" class="field" autocomplete="tel" aria-describedby="phone-error">
                             <span id="phone-error" class="form-error"></span>
                         </div>
 
                         <div class="form-group">
-                            <label for="message">Message *</label>
-                            <textarea id="message" rows="4" placeholder="Write your inquiry..."></textarea>
+                            <label for="message">Message</label>
+                            <textarea id="message" class="field" rows="5" required aria-describedby="message-error"></textarea>
                             <span id="message-error" class="form-error"></span>
                         </div>
 
-                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Message</button>
-                        <div id="form-success" class="form-success"></div>
+                        <button type="submit" class="btn btn-whatsapp">Continue on WhatsApp</button>
+                        <div id="form-success" class="form-success" role="status"></div>
                     </form>
                 </div>
 
                 <!-- Store Details & Google Map -->
                 <div>
-                    <div class="card-box">
-                        <h2>Store Information</h2>
-                        <div class="info-row">
-                            <strong>Address</strong>
-                            No. 42, Galle Road, Colombo 03, Sri Lanka
+                    <h2>Visit or call</h2>
+                    <dl class="store-info">
+                        <div>
+                            <dt>Address</dt>
+                            <dd>No. 42, Galle Road, Colombo 03<br>
+                                <a href="https://www.google.com/maps/search/?api=1&amp;query=42+Galle+Road,+Colombo+03,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="text-link">Open in Google Maps</a></dd>
                         </div>
-                        <div class="info-row">
-                            <strong>Phone / WhatsApp</strong>
-                            +94 77 123 4567
-                        </div>
-                        <div class="info-row">
-                            <strong>Email</strong>
-                            hello@kumududresspoint.lk
-                        </div>
-                        <div class="info-row">
-                            <strong>Opening Hours</strong>
-                            Mon – Sat: 10:00 AM – 8:00 PM<br>
-                            Sunday &amp; Poya Days: 11:00 AM – 6:00 PM
-                        </div>
-                        <a
-                            href="https://wa.me/94771234567?text=Hello%20Kumudu%20Dress%20Point!%20I%20have%20an%20inquiry."
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="btn btn-whatsapp"
-                            style="margin-top: 8px;"
-                        >
-                            Chat on WhatsApp
-                        </a>
-                    </div>
+                        <div><dt>Phone</dt><dd><a href="tel:+94771234567" class="text-link">+94 77 123 4567</a></dd></div>
+                        <div><dt>Email</dt><dd><a href="mailto:hello@kumududresspoint.lk" class="text-link">hello@kumududresspoint.lk</a></dd></div>
+                        <div><dt>Hours</dt><dd>Monday to Saturday, 10:00 AM – 8:00 PM<br>Sunday and Poya days, 11:00 AM – 6:00 PM</dd></div>
+                    </dl>
 
                     <div class="map-box">
                         <iframe
-                            title="Kumudu Dress Point Colombo Location"
+                            title="Map showing Galle Road, Colombo 03"
                             loading="lazy"
-                            src="https://www.google.com/maps?q=Galle+Road,+Colombo+03,+Sri+Lanka&output=embed"
+                            src="https://www.google.com/maps?q=Galle+Road,+Colombo+03,+Sri+Lanka&amp;output=embed"
                         ></iframe>
                     </div>
                 </div>
@@ -120,57 +109,55 @@
 
     <!-- Footer -->
     <footer class="site-footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <h3>Kumudu Dress Point</h3>
-                    <p>Modern classic clothing store offering women's, men's, ethnic, and everyday essentials in Colombo.</p>
-                </div>
-                <div>
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Contact Details</h3>
-                    <p>No. 42, Galle Road, Colombo 03</p>
-                    <p>Phone: +94 77 123 4567</p>
-                    <p>Email: hello@kumududresspoint.lk</p>
-                </div>
+        <div class="container footer-grid">
+            <div>
+                <h2>Kumudu Dress Point</h2>
+                <p>Women's, men's and ethnic wear, and accessories, from our shop in Colombo&nbsp;03.</p>
             </div>
-            <div class="footer-bottom">
-                &copy; 2026 Kumudu Dress Point. All Rights Reserved.
+            <div>
+                <h2>Shop</h2>
+                <ul>
+                    <li><a href="products.html?category=Women">Women</a></li>
+                    <li><a href="products.html?category=Men">Men</a></li>
+                    <li><a href="products.html?category=Ethnic">Ethnic</a></li>
+                    <li><a href="products.html?category=Accessories">Accessories</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li>No. 42, Galle Road, Colombo&nbsp;03</li>
+                    <li><a href="tel:+94771234567">+94 77 123 4567</a></li>
+                    <li><a href="mailto:hello@kumududresspoint.lk">hello@kumududresspoint.lk</a></li>
+                </ul>
             </div>
         </div>
+        <p class="container footer-bottom">&copy; 2026 Kumudu Dress Point</p>
     </footer>
 
-    <!-- Shopping Cart Modal -->
-    <div id="cart-modal" class="cart-modal">
+    <!-- Shopping Cart Drawer (<dialog> gives us Esc to close and keyboard focus handling) -->
+    <dialog id="cart-modal" class="cart-drawer" aria-labelledby="cart-title">
         <div class="cart-box">
             <div class="cart-header">
-                <h2>Your Shopping Cart</h2>
+                <h2 id="cart-title">Your cart</h2>
                 <button type="button" class="close-btn" onclick="closeCart()" aria-label="Close cart">&times;</button>
             </div>
+            <div id="cart-undo" class="cart-undo" role="status"></div>
             <div id="cart-items" class="cart-items"></div>
-            <div class="cart-footer">
+            <div id="cart-footer" class="cart-footer">
                 <div class="cart-total">
-                    <span>Total:</span>
+                    <span>Total</span>
                     <span id="cart-total">Rs. 0</span>
                 </div>
-                <div class="cart-footer-buttons">
-                    <button type="button" class="btn btn-outline" onclick="clearCart()">Clear</button>
-                    <button type="button" class="btn btn-whatsapp" onclick="orderCartOnWhatsApp()">Order on WhatsApp</button>
-                </div>
+                <button type="button" class="btn btn-whatsapp btn-block" onclick="orderCartOnWhatsApp()">Order on WhatsApp</button>
+                <p class="cart-note">WhatsApp opens with your order written out. Nothing is sent until you press send.</p>
+                <button type="button" class="text-btn" onclick="clearCart()">Clear cart</button>
             </div>
         </div>
-    </div>
+    </dialog>
 
     <!-- Notification Toast -->
-    <div id="toast" class="toast"></div>
+    <div id="toast" class="toast" role="status"></div>
 
     <script src="js/script.js"></script>
 </body>
